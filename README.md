@@ -8,13 +8,15 @@
 
 Five Google Agent Development Kit (ADK) agents, each built end-to-end with code, documentation, and a walkthrough video.
 
-| # | Agent | Folder | Reference |
-|---|-------|--------|-----------|
-| a | Deep Research Agent for Lead Generation | [`a-lead-generation-agent/`](./a-lead-generation-agent) | [Google Cloud blog](https://cloud.google.com/blog/products/ai-machine-learning/build-a-deep-research-agent-with-google-adk) · [sample repo](https://github.com/MagnIeeT/leadGenerationAgentADK) |
-| b | Advanced Tool Agent using Gemini CLI inside an ADK pipeline | [`b-gemini-cli-tool-agent/`](./b-gemini-cli-tool-agent) | [Medium article](https://medium.com/@derrickchwong/combine-adk-gemini-cli-and-cloud-run-c5dea5118853) · [sample repo](https://github.com/derrickchwong/gemini-cli-on-adk) |
-| c | MCP Tools-based Agent for Bug Assistance | [`c-mcp-bug-assistant/`](./c-mcp-bug-assistant) | [Google Cloud blog](https://cloud.google.com/blog/topics/developers-practitioners/tools-make-an-agent-from-zero-to-assistant-with-adk) · [sample code](https://github.com/google/adk-samples/tree/main/python/agents/software-bug-assistant) |
-| d | Production-Quality Code Review Assistant | [`d-code-review-assistant/`](./d-code-review-assistant) | [Codelab](https://codelabs.developers.google.com/adk-code-reviewer-assistant/instructions?hl=en#0) · [sample repo](https://github.com/ayoisio/adk-code-review-assistant) |
-| e | Production-Quality E-Commerce Agent | [`e-ecommerce-agent/`](./e-ecommerce-agent) | [Codelab](https://codelabs.developers.google.com/codelabs/sports-agent-adk-mcp-alloydb?hl=en#8) · [sample repo](https://github.com/mtoscano84/sports-agent-adk-mcp-alloydb) |
+| # | Agent | Run in Colab | Reference |
+|---|-------|--------------|-----------|
+| a | Deep Research Agent for Lead Generation | [`a-lead-generation-agent/`](https://colab.research.google.com/github/yashaswinidinesh/Assignment-3---buidl-e2e-google-adk-agents-applications/blob/main/Assignment3_ADK_Agents_Demo.ipynb) | [Google Cloud blog](https://cloud.google.com/blog/products/ai-machine-learning/build-a-deep-research-agent-with-google-adk) · [sample repo](https://github.com/MagnIeeT/leadGenerationAgentADK) |
+| b | Advanced Tool Agent using Gemini CLI inside an ADK pipeline | [`b-gemini-cli-tool-agent/`](https://colab.research.google.com/github/yashaswinidinesh/Assignment-3---buidl-e2e-google-adk-agents-applications/blob/main/Assignment3_ADK_Agents_Demo.ipynb) | [Medium article](https://medium.com/@derrickchwong/combine-adk-gemini-cli-and-cloud-run-c5dea5118853) · [sample repo](https://github.com/derrickchwong/gemini-cli-on-adk) |
+| c | MCP Tools-based Agent for Bug Assistance | [`c-mcp-bug-assistant/`](https://colab.research.google.com/github/yashaswinidinesh/Assignment-3---buidl-e2e-google-adk-agents-applications/blob/main/Assignment3_ADK_Agents_Demo.ipynb) | [Google Cloud blog](https://cloud.google.com/blog/topics/developers-practitioners/tools-make-an-agent-from-zero-to-assistant-with-adk) · [sample code](https://github.com/google/adk-samples/tree/main/python/agents/software-bug-assistant) |
+| d | Production-Quality Code Review Assistant | [`d-code-review-assistant/`](https://colab.research.google.com/github/yashaswinidinesh/Assignment-3---buidl-e2e-google-adk-agents-applications/blob/main/Assignment3_ADK_Agents_Demo.ipynb) | [Codelab](https://codelabs.developers.google.com/adk-code-reviewer-assistant/instructions?hl=en#0) · [sample repo](https://github.com/ayoisio/adk-code-review-assistant) |
+| e | Production-Quality E-Commerce Agent | [`e-ecommerce-agent/`](https://colab.research.google.com/github/yashaswinidinesh/Assignment-3---buidl-e2e-google-adk-agents-applications/blob/main/Assignment3_ADK_Agents_Demo.ipynb) | [Codelab](https://codelabs.developers.google.com/codelabs/sports-agent-adk-mcp-alloydb?hl=en#8) · [sample repo](https://github.com/mtoscano84/sports-agent-adk-mcp-alloydb) |
+
+All five link to the same notebook — it's one combined Colab that runs all 5 agents in sequence. The actual source code for each is still browsable in its folder (e.g. [`a-lead-generation-agent/`](./a-lead-generation-agent)).
 
 ## Repository Structure
 
