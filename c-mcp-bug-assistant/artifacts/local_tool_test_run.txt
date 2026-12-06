@@ -1,0 +1,2 @@
+{'id': 1, 'title': 'Null pointer in order service', 'severity': 'high', 'summary': 'Empty cart not validated before order creation', 'suspected_files': ['orders/service.py', 'orders/models.py']}
+[{'id': 1, 'title': 'Null pointer in order service', 'severity': 'high', 'summary': 'Empty cart not validated before order creation', 'suspected_files': ['orders/service.py', 'orders/models.py']}]

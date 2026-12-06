@@ -1,0 +1,1 @@
+{'success': False, 'output': '', 'error': 'gemini CLI not found on PATH. Install with `npm install -g @google/gemini-cli` and authenticate.'}

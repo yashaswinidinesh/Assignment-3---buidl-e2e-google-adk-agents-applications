@@ -1,0 +1,14 @@
+--- search_products("running") ---
+[{'id': 'SKU-1001', 'name': 'Trail Running Shoes', 'category': 'footwear', 'price': 89.99, 'stock': 42, 'description': 'Lightweight trail runners with grippy outsole.'}, {'id': 'SKU-1003', 'name': 'Performance Running Jacket', 'category': 'apparel', 'price': 119.0, 'stock': 18, 'description': 'Wind- and water-resistant, packable.'}, {'id': 'SKU-1004', 'name': 'GPS Running Watch', 'category': 'electronics', 'price': 249.99, 'stock': 7, 'description': 'GPS, heart rate, 14-day battery.'}]
+
+--- add_to_cart(SKU-1001, 2) ---
+{'success': True, 'cart': {'lines': [{'product_id': 'SKU-1001', 'name': 'Trail Running Shoes', 'quantity': 2, 'unit_price': 89.99, 'line_total': 179.98}], 'grand_total': 179.98}}
+
+--- add_to_cart(SKU-1004, 1) ---
+{'success': True, 'cart': {'lines': [{'product_id': 'SKU-1001', 'name': 'Trail Running Shoes', 'quantity': 2, 'unit_price': 89.99, 'line_total': 179.98}, {'product_id': 'SKU-1004', 'name': 'GPS Running Watch', 'quantity': 1, 'unit_price': 249.99, 'line_total': 249.99}], 'grand_total': 429.97}}
+
+--- view_cart() ---
+{'lines': [{'product_id': 'SKU-1001', 'name': 'Trail Running Shoes', 'quantity': 2, 'unit_price': 89.99, 'line_total': 179.98}, {'product_id': 'SKU-1004', 'name': 'GPS Running Watch', 'quantity': 1, 'unit_price': 249.99, 'line_total': 249.99}], 'grand_total': 429.97}
+
+--- checkout() ---
+{'success': True, 'order': {'order_id': 'ORD-25018514', 'lines': [{'product_id': 'SKU-1001', 'name': 'Trail Running Shoes', 'quantity': 2, 'unit_price': 89.99, 'line_total': 179.98}, {'product_id': 'SKU-1004', 'name': 'GPS Running Watch', 'quantity': 1, 'unit_price': 249.99, 'line_total': 249.99}], 'total': 429.97, 'status': 'confirmed'}}

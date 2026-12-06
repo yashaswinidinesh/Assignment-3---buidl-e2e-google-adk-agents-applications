@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "findings": [],
+  "error": null
+}
+{
+  "success": true,
+  "findings": [
+    {
+      "file": "/tmp/adk-agents-assignment3/d-code-review-assistant/artifacts/sample_bad_code/bad.py",
+      "line": 1,
+      "code": "I001",
+      "message": "Import block is un-sorted or un-formatted"
+    },
+    {
+      "file": "/tmp/adk-agents-assignment3/d-code-review-assistant/artifacts/sample_bad_code/bad.py",
+      "line": 1,
+      "code": "F401",
+      "message": "`os` imported but unused"
+    },
+    {
+      "file": "/tmp/adk-agents-assignment3/d-code-review-assistant/artifacts/sample_bad_code/bad.py",
+      "line": 2,
+      "code": "F401",
+      "message": "`sys` imported but unused"
+    },
+    {
+      "file": "/tmp/adk-agents-assignment3/d-code-review-assistant/artifacts/sample_bad_code/bad.py",
+      "line": 3,
+      "code": "F401",
+      "message": "`json` imported but unused"
+    },
+    {
+      "file": "/tmp/adk-agents-assignment3/d-code-review-assistant/artifacts/sample_bad_code/bad.py",
+      "line": 6,
+      "code": "F841",
+      "message": "Local variable `x` is assigned to but never used"
+    }
+  ],
+  "error": null
+}
