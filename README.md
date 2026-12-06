@@ -29,15 +29,18 @@ Each agent folder follows the same layout:
 
 ## Video Walkthrough
 
-🎥 **YouTube link:** _TODO — add combined or per-agent walkthrough video link(s) here_
+🎥 **YouTube link:** _[paste your single walkthrough video link here]_
 
-| Agent | Video |
-|-------|-------|
-| a — Lead Generation | _TBD_ |
-| b — Gemini CLI Tool Agent | _TBD_ |
-| c — MCP Bug Assistant | _TBD_ |
-| d — Code Review Assistant | _TBD_ |
-| e — E-Commerce Agent | _TBD_ |
+One combined recording covering all 5 agents, run live from the Colab
+notebook below.
+
+## Run It Yourself
+
+**[Open the demo notebook in Google Colab](https://colab.research.google.com/github/yashaswinidinesh/Assignment-3---buidl-e2e-google-adk-agents-applications/blob/main/Assignment3_ADK_Agents_Demo.ipynb)**
+
+Paste a free Gemini API key ([get one here](https://aistudio.google.com/apikey))
+when prompted, then run all cells top to bottom to execute all 5 agents
+end-to-end.
 
 ## Status
 
@@ -69,11 +72,3 @@ adk run src
 Each `docs/README.md` has agent-specific prerequisites (e.g. Node/npx for
 the MCP agent, the `gemini` CLI for agent b, `ruff` for agent d) and example
 prompts to try.
-
-## Publishing to your GitHub
-
-This folder is already a local git repo with one commit. To publish:
-```bash
-gh repo create <your-repo-name> --public --source=. --remote=origin --push
-# or: git remote add origin <your-repo-url> && git push -u origin main
-```
