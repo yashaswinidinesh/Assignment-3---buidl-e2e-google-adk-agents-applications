@@ -31,7 +31,7 @@ Each agent folder follows the same layout:
 
 ## Video Walkthrough
 
-🎥 **YouTube link:** _[paste your single walkthrough video link here]_
+🎥 **Video:** [Watch the demo](https://drive.google.com/file/d/1Am5AG88WE4PLPihkWQrffqpgYrlS2_we/view?usp=share_link)
 
 One combined recording covering all 5 agents, run live from the Colab
 notebook below.
